@@ -24,18 +24,16 @@ Realtime level editing and async mesh/collision generation provides a fast and r
 - Different types of mesh configurations.
 - Generate collsion & Invisible walls automatically.
 
-**Demo Video**: [YouTube Link](#) 
+**Demo Video**: [YouTube Link](https://youtu.be/vj0up2yuLzs) 
 
 ---
 
 ## Installation
 
 ### From FAB
-1. Open [FAB](https://www.fab.com)
-2. Search for "SoulslikeLevelEditor"
-3. Purchase
-4. Open Epic Games Launcher - Unreal Engine - Library
-5. Install from Fab Library
+1. Open [FAB Product](https://fab.com/s/abec802475f9) and purchase
+2. Open Epic Games Launcher - Unreal Engine - Library
+3. Install from Fab Library
 
 **⚠️ Note**: Always back up your project before installing new plugins.
 
